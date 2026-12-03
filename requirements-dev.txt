@@ -1,0 +1,9 @@
+# Test/tooling dependencies only — the runtime is pure Python standard library.
+# Versions are exact and were frozen from a clean Python 3.12 environment.
+pytest==8.3.4
+hypothesis==6.122.3
+attrs==26.1.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+sortedcontainers==2.4.0
