@@ -4,9 +4,9 @@ Candidate Name: Bhargav Sargunesan Venkatesh
 
 Institution & Roll Identifier: VIT Chennai | 23BCE5111
 
-GitHub Repository Link: https://github.com/OWNER/yubi-challenge-voice-safety
+GitHub Repository Link: https://github.com/bsarg/yubi-challenge-voice-safety
 
-Target Commit Hash: PENDING_SHA
+Target Commit Hash: 80aa77b6cf88a71aa57c6bf78e627da1e0a064a5 (frozen submission code commit; this metadata commit records it)
 
 ## 1. Problem Definition
 
