@@ -1,4 +1,4 @@
-# Aegis — Voice Agent Safety & Invariant Verification
+# Voice Agent Safety & Invariant Verification
 
 **Problem 4 — AI Voice Agent Safety & Invariant Verification**
 
